@@ -1,0 +1,12 @@
+# Build output
+*.exe
+*.dll
+*.so
+*.o
+__pycache__/
+
+# Local agent config
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+.mcp.json
